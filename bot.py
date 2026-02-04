@@ -1,7 +1,8 @@
 import telebot
+import os
 
 TOKEN = "8377688247:AAHCna7AqKUUpB-R29FKWw-Cpk8oaNziBpc"
-bot = telebot.TeleBot(TOKEN)
+bot = telebot.TeleBot(os.getenv("8377688247:AAHCna7AqKUUpB-R29FKWw-Cpk8oaNziBpc"))
 
 
 @bot.message_handler(commands=['start'])
